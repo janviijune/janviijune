@@ -1,57 +1,32 @@
-<!-- Master Head -->
-<a>
-  <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" alt="MasterHead" style="width:100%;">
-</a>
-
-<!-- Greeting and Intro -->
-<h1 align="left">Hiiii !!👋 </h1>
-<p align="left" style="font-size: 1.2rem;">
-  I'm <strong>Janvie Verma </strong>, passionate about designing and building problem-solving solutions.
+<p align="center">
+  <img src="assets/janvie-neon-banner.png" width="100%" alt="Janvie Verma — AI development, backend engineering and LLM evaluation. Neon pink stars and a heart on a plum background." />
 </p>
 
-<!-- Coding GIF -->
-<img align="right" alt="Coding" width="400" src="https://media.giphy.com/media/RbDKaczqWovIugyJmW/giphy.gif" />
+<p align="center">
+  <a href="https://www.linkedin.com/in/janvie-verma"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Janvie%20Verma-AD1457?style=flat-square&amp;labelColor=321129" /></a>
+  <a href="https://github.com/janviijune?tab=repositories"><img alt="GitHub projects" src="https://img.shields.io/badge/GitHub-Projects-AD1457?style=flat-square&amp;labelColor=321129" /></a>
+</p>
 
-<!-- About Me -->
-<h3>💡 About Me</h3>
-<ul>
-  <li>💻 Passionate about design and detail-oriented development</li>
-  <li>🔭 Currently building the <strong>Nyaya Vidhi</strong> community</li>
-  <li>🌱 Always learning and exploring new technologies</li>
-</ul>
+## 🎀 About me
 
-<hr>
+I’m Janvie, a Computer Science student specializing in AI and ML at **VIT Bhopal University**, graduating in 2027. I build AI applications in Python and TypeScript. I especially enjoy defining what a feature should do, testing it against actual application state, and tracing what went wrong when a case fails.
 
-<!-- Tech Stack -->
-<h3>🛠️ Tech Stack</h3>
-<div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="HTML" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="CSS" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="JavaScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="TypeScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="React" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="Next.js" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" height="40" alt="Dart" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="40" alt="Flutter" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="40" alt="Firebase" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="MySQL" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="PostgreSQL" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" height="40" alt="GCP" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="40" alt="Azure" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" height="40" alt="Supabase" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="Figma" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/inkscape/inkscape-original.svg" height="40" alt="Inkscape" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gimp/gimp-original.svg" height="40" alt="GIMP" />
-  <img src="https://spline.design/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fspline_logo.647803e0.png&w=128&q=75" height="40" alt="Spline" />
-  <img src="https://upload.wikimedia.org/wikipedia/commons/9/90/DaVinci_Resolve_17_logo.svg" height="40" alt="DaVinci Resolve" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="Docker" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="40" alt="Kubernetes" />
-  <img src="https://i.pinimg.com/736x/4e/51/e6/4e51e673a4cab52660512041d00e9186.jpg" height="40" alt="Unreal Engine" />
-</div>
+## 💻 Tech stack
 
-<hr>
+| Area | What I use |
+| :--- | :--- |
+| **AI agents and automation** | Gemini API · MCP · function calling · structured JSON outputs · prompt engineering · retrieval-augmented generation (RAG) |
+| **LLM evaluation** | Python test harnesses · expected outcomes · code-based scoring · tool-call traces · regression testing and failure analysis |
+| **Backend and data** | Python · FastAPI · REST APIs · PostgreSQL · SQL |
+| **Frontend** | TypeScript · React · Next.js · Node.js for frontend builds |
+| **Machine learning** | PyTorch · scikit-learn · baseline comparisons · F1, recall, Precision@K, and mIoU |
+| **Developer tools** | Git · Docker · OpenAI Codex |
 
-<!-- GitHub Stats -->
-<h3>📊 GitHub Stats</h3>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=startwithsahitya&layout=compact" alt="Top Languages">
+**Learning next** · Playwright and browser automation
+
+## 💗 Selected projects
+
+- **Twiggy Genie** — A Gemini food-ordering assistant with eight typed MCP tools. The Python eval suite checks tool calls and actual cart state. In a live run, **34 of 40 cases passed with zero observed constraint violations**. [Code](https://github.com/janviijune/twiggy-genie) · [Eval results](https://github.com/janviijune/twiggy-genie/blob/main/eval-results.json)
+- **AutoInspect-X** — Vehicle damage segmentation with PyTorch. Compared a CNN–Transformer and a ResNet34 U-Net on CarDD and served inference with FastAPI.
+- **Nyaya Vidhi** — A legal information prototype built with React and TypeScript, with six chat modes and category-specific response templates. [Live prototype](https://nyayavidhi.online)
+- **Vigilant AI** — A Next.js proctoring app with role-based JWT authentication, MySQL, and multi-face detection. [Code](https://github.com/janviijune/vigilant-ai)
