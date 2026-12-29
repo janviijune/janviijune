@@ -1,32 +1,39 @@
 <p align="center">
-  <img src="assets/janvie-neon-banner.png" width="100%" alt="Janvie Verma — AI development, backend engineering and LLM evaluation. Neon pink stars and a heart on a plum background." />
+  <img src="assets/janvie-pink-studio.gif" width="100%" alt="Janvie Verma — AI, Python, and building things. A pink grid with a bow, cherries, and twinkling stars." />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/janvie-verma"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Janvie%20Verma-AD1457?style=flat-square&amp;labelColor=321129" /></a>
-  <a href="https://github.com/janviijune?tab=repositories"><img alt="GitHub projects" src="https://img.shields.io/badge/GitHub-Projects-AD1457?style=flat-square&amp;labelColor=321129" /></a>
+  <a href="https://www.linkedin.com/in/janvie-verma"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-A91962?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" /></a>
+  <a href="https://github.com/janviijune?tab=repositories"><img alt="GitHub repositories" src="https://img.shields.io/badge/Explore%20my%20repos-6A2359?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
 </p>
 
-## 🎀 About me
+### 🎀 Hi, I’m Janvie!
 
-I’m Janvie, a Computer Science student specializing in AI and ML at **VIT Bhopal University**, graduating in 2027. I build AI applications in Python and TypeScript. I especially enjoy defining what a feature should do, testing it against actual application state, and tracing what went wrong when a case fails.
+I’m studying **Computer Science (AI & ML) at VIT Bhopal**, graduating in **2027**. I build AI apps in Python and TypeScript. My favorite part is turning a weird AI answer into a test I can run again.
 
-## 💻 Tech stack
+## 💖 My tech stack
 
-| Area | What I use |
-| :--- | :--- |
-| **AI agents and automation** | Gemini API · MCP · function calling · structured JSON outputs · prompt engineering · retrieval-augmented generation (RAG) |
-| **LLM evaluation** | Python test harnesses · expected outcomes · code-based scoring · tool-call traces · regression testing and failure analysis |
-| **Backend and data** | Python · FastAPI · REST APIs · PostgreSQL · SQL |
-| **Frontend** | TypeScript · React · Next.js · Node.js for frontend builds |
-| **Machine learning** | PyTorch · scikit-learn · baseline comparisons · F1, recall, Precision@K, and mIoU |
-| **Developer tools** | Git · Docker · OpenAI Codex |
+**🩷 AI & automation** · Gemini API, MCP, function calling, structured JSON outputs, prompt engineering, RAG<br>
+**🧁 LLM evals** · Python test harnesses, expected outcomes, code-based scoring, tool-call traces, regression tests, failure analysis<br>
+**🍒 Backend & data** · Python, FastAPI, REST APIs, PostgreSQL, SQL<br>
+**🎀 Frontend** · TypeScript, React, Next.js, Node.js for frontend builds<br>
+**✨ ML & dev tools** · PyTorch, scikit-learn, F1, recall, Precision@K, mIoU, Git, Docker, OpenAI Codex
 
-**Learning next** · Playwright and browser automation
+**🌷 Learning next** · Playwright and browser automation
 
-## 💗 Selected projects
+## 💌 My project scrapbook
 
-- **Twiggy Genie** — A Gemini food-ordering assistant with eight typed MCP tools. The Python eval suite checks tool calls and actual cart state. In a live run, **34 of 40 cases passed with zero observed constraint violations**. [Code](https://github.com/janviijune/twiggy-genie) · [Eval results](https://github.com/janviijune/twiggy-genie/blob/main/eval-results.json)
-- **AutoInspect-X** — Vehicle damage segmentation with PyTorch. Compared a CNN–Transformer and a ResNet34 U-Net on CarDD and served inference with FastAPI.
-- **Nyaya Vidhi** — A legal information prototype built with React and TypeScript, with six chat modes and category-specific response templates. [Live prototype](https://nyayavidhi.online)
-- **Vigilant AI** — A Next.js proctoring app with role-based JWT authentication, MySQL, and multi-face detection. [Code](https://github.com/janviijune/vigilant-ai)
+> ### 🍓 Twiggy Genie
+> A Gemini food-ordering assistant with **8 typed MCP tools**. The Python eval suite checks tool calls and actual cart state. A live run passed **34 of 40 cases** with **zero observed constraint violations**.<br>
+> [Code](https://github.com/janviijune/twiggy-genie) · [Live demo](https://twiggy-genie-production-8be2be18.up.railway.app/) · [Eval results](https://github.com/janviijune/twiggy-genie/blob/main/eval-results.json)
+
+> ### 🚗 AutoInspect-X
+> Compared a CNN–Transformer and a ResNet34 U-Net for vehicle damage segmentation on CarDD. Built with PyTorch and served predictions through FastAPI.
+
+> ### 🌸 Nyaya Vidhi
+> A legal information prototype with **six chat modes** and category-specific response templates, built with React and TypeScript.<br>
+> [Live prototype](https://nyayavidhi.online)
+
+> ### 🔐 Vigilant AI
+> A Next.js proctoring app with role-based JWT authentication, a MySQL database, and multi-face detection.<br>
+> [Code](https://github.com/janviijune/vigilant-ai)
