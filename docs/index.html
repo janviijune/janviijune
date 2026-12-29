@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Janvie Verma’s portfolio. Python, AI agents, backend engineering, and LLM evaluation.">
+  <meta name="theme-color" content="#fff9f6">
+  <title>Janvie Verma · AI Developer</title>
+  <link rel="icon" href="icon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="portfolio.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="brand" href="#top" aria-label="Janvie Verma home"><span aria-hidden="true">jv.</span> Janvie Verma</a>
+    <nav aria-label="Main navigation">
+      <a href="#work">Work</a><a href="#about">About</a><a class="nav-contact" href="#contact">Contact <span class="arrow" aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero wrap" aria-labelledby="intro">
+      <div class="hero-copy">
+        <p class="eyebrow"><span aria-hidden="true">✦</span> Hi, I’m Janvie Verma</p>
+        <h1 id="intro">I build AI apps<br>and <em>test how<br class="desktop-break"> they behave.</em></h1>
+        <p class="intro">I’m a Computer Science student at VIT Bhopal. I use Python and TypeScript to build AI agents, backend APIs, and tests that check what an app actually does.</p>
+        <div class="hero-links">
+          <a class="button primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
+          <a class="button secondary" href="https://github.com/janviijune">GitHub <span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <span class="sparkle sparkle-a">✧</span><span class="sparkle sparkle-b">✦</span><span class="sparkle sparkle-c">✧</span>
+        <div class="paper-under"></div>
+        <aside class="paper">
+          <div class="paper-top"><span>From my desk</span><span>♡</span></div>
+          <p>Janvie’s<br><em>dev notes</em></p>
+          <div class="paper-rule"></div>
+          <ol><li>Build the feature</li><li>Check what it did</li><li>Keep the edge case</li></ol>
+        </aside>
+        <span class="paper-sticker">tested with care ♡</span>
+      </div>
+    </section>
+
+    <section id="work" class="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div><p class="eyebrow">Portfolio</p><h2 id="work-title">Selected <em>work</em></h2></div>
+          <div class="filters" role="group" aria-label="Filter projects" hidden>
+            <button type="button" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" data-filter="ai" aria-pressed="false">AI &amp; ML</button>
+            <button type="button" data-filter="web" aria-pressed="false">Web apps</button>
+          </div>
+          <p id="filter-status" class="sr-only" aria-live="polite"></p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project" data-category="ai web">
+            <div class="project-art genie-art" aria-hidden="true">
+              <div class="mini-window"><span class="mini-bar">✦ &nbsp; TWIGGY GENIE</span><div class="bubble">Find a dish within my budget.</div><div class="bubble reply">Search menus → Review cart</div></div>
+              <span class="art-note">AI agent</span>
+            </div>
+            <div class="project-content">
+              <p class="eyebrow">AI agent · LLM evaluation</p>
+              <h3>Twiggy Genie</h3>
+              <p>A Gemini food-ordering assistant with <strong>8 typed MCP tools</strong>. Its Python evaluation suite checks tool calls against cart and order state.</p>
+              <p class="result"><strong>34 of 40</strong> live cases passed, with zero observed constraint violations.</p>
+              <div class="project-links"><a href="https://twiggy-genie-production-8be2be18.up.railway.app/">Live demo <span class="arrow" aria-hidden="true">↗</span></a><a href="https://github.com/janviijune/twiggy-genie">Source <span class="arrow" aria-hidden="true">↗</span></a><a href="https://github.com/janviijune/twiggy-genie/blob/main/eval-results.json">Eval results <span class="arrow" aria-hidden="true">↗</span></a></div>
+            </div>
+          </article>
+
+          <article class="project" data-category="ai">
+            <div class="project-art inspect-art" aria-hidden="true">
+              <div class="mini-window score-window"><span class="mini-bar">◈ &nbsp; CARDD BENCHMARK</span><div class="score"><span>CNN–Transformer</span><strong>0.6732</strong></div><div class="score baseline"><span>ResNet34 U-Net</span><strong>0.6681</strong></div></div>
+              <span class="art-note">Validation mIoU</span>
+            </div>
+            <div class="project-content">
+              <p class="eyebrow">Computer vision · Team capstone</p>
+              <h3>AutoInspect-X</h3>
+              <p>Segments visible vehicle damage from photos. The capstone compares a CNN–Transformer hybrid with a ResNet34 U-Net across four controlled runs.</p>
+              <p class="result">PyTorch, FastAPI, Next.js, and CarDD.</p>
+              <div class="project-links"><a href="https://github.com/janviijune/autoinspect-x">Source <span class="arrow" aria-hidden="true">↗</span></a><a href="https://github.com/janviijune/autoinspect-x/blob/main/AutoInspect-X_Research_Report_Corrected.md">Research report <span class="arrow" aria-hidden="true">↗</span></a></div>
+            </div>
+          </article>
+
+          <article class="project compact" data-category="web">
+            <div class="project-content">
+              <p class="eyebrow">React · TypeScript</p>
+              <h3>Nyaya Vidhi</h3>
+              <p>A legal information prototype with six chat modes and category-specific response templates.</p>
+              <div class="project-links"><a href="https://nyayavidhi.online/">Live prototype <span class="arrow" aria-hidden="true">↗</span></a></div>
+            </div>
+          </article>
+
+          <article class="project compact" data-category="web">
+            <div class="project-content">
+              <p class="eyebrow">Next.js · MySQL</p>
+              <h3>Vigilant AI</h3>
+              <p>An online proctoring app with role-based JWT authentication and multi-face detection.</p>
+              <div class="project-links"><a href="https://github.com/janviijune/vigilant-ai">Source <span class="arrow" aria-hidden="true">↗</span></a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about wrap" aria-labelledby="about-title">
+      <div>
+        <p class="eyebrow">About me</p>
+        <h2 id="about-title">A little <em>about me</em></h2>
+        <p>I’m graduating in 2027 with a B.Tech in Computer Science and Engineering (AI &amp; ML). At She Can Foundation, I built Python automation workflows that helped sync over 1,000 leads across four platforms. At App Synergies, I benchmarked four fraud detection models and served inference with FastAPI.</p>
+      </div>
+      <div class="toolkit">
+        <h3>My toolkit</h3>
+        <ul class="pills"><li>Python</li><li>TypeScript</li><li>FastAPI</li><li>PostgreSQL</li><li>React</li><li>Next.js</li><li>Gemini API</li><li>MCP</li><li>RAG</li><li>LLM evals</li><li>PyTorch</li><li>Docker</li></ul>
+      </div>
+    </section>
+
+    <section id="contact" class="contact wrap" aria-labelledby="contact-title">
+      <div class="contact-inner">
+        <span aria-hidden="true" class="contact-heart">♡</span>
+        <h2 id="contact-title">Let’s <em>connect.</em></h2>
+        <p>I’m interested in early-career roles in AI development, backend engineering, and LLM evaluation.</p>
+        <div class="hero-links"><a class="button primary" href="https://www.linkedin.com/in/janvie-verma">LinkedIn <span class="arrow" aria-hidden="true">↗</span></a><a class="button secondary" href="https://github.com/janviijune">GitHub <span class="arrow" aria-hidden="true">↗</span></a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap"><span>Janvie Verma</span><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>
