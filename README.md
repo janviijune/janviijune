@@ -7,6 +7,8 @@
   <a href="#featured-projects"><img alt="Jump to featured projects" src="https://img.shields.io/badge/Featured%20projects-F4CEDD?style=flat-square&amp;logo=github&amp;logoColor=6F294C" /></a>
 </p>
 
+<p align="center"><a href="docs">Portfolio website source</a></p>
+
 ### Hi, I’m Janvie 🎀
 
 I build AI applications in **Python and TypeScript**, with a focus on tool calling, backend APIs, and LLM evaluation. I’m studying **Computer Science (AI & ML) at VIT Bhopal**, graduating in 2027.
