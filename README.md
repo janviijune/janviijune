@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/janvie-pink-studio.gif" width="100%" alt="Janvie Verma — AI, Python, and building things. A pink grid with a bow, cherries, and twinkling stars." />
+  <img src="assets/janvie-neon-tech.png" width="100%" alt="Janvie Verma — AI development, Python, and LLM evaluation. A neon-pink pixel heart and circuit traces on a dark plum background." />
 </p>
 
 <p align="center">
