@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/janvie-neon-tech.png" width="100%" alt="Janvie Verma — AI development, Python, and LLM evaluation. A neon-pink pixel heart and circuit traces on a dark plum background." />
+  <img src="assets/janvie-blush-ribbon.png" width="100%" alt="Janvie Verma — AI development, Python, and LLM evaluation. A delicate ribbon and rose-colored lettering on blush stationery." />
 </p>
 
 <p align="center">
